@@ -6,6 +6,8 @@ A simple wrapper around [cz-conventional-changelog](https://github.com/commitize
 
 ## Installation
 
+Requires Node.js 22.23.5+, 24.22.3+ or 26.13.1+, and commitizen 4.3.1 or later, which npm and pnpm install with the adapter as a peer dependency.
+
 Make your repository [commitizen friendly](https://github.com/commitizen/cz-cli#making-your-repo-commitizen-friendly) using the commitizen cli.
 
 ```sh

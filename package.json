@@ -23,11 +23,15 @@
     "node": "^22.23.5 || ^24.22.3 || >=26.13.1"
   },
   "dependencies": {
-    "commitizen": "^5.1.0",
-    "cz-conventional-changelog": "5.0.1"
+    "@commitizen/config": "^1.0.1",
+    "cz-conventional-changelog": "6.1.0"
+  },
+  "peerDependencies": {
+    "commitizen": "^4.3.1 || ^5.0.0 || ^6.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
+    "commitizen": "^6.0.0",
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-import": "^2.31.0",

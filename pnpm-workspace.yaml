@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - cz-conventional-changelog@6.1.0
+  - commitizen@6.0.0
