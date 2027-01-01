@@ -1,6 +1,6 @@
 {
   "name": "cz-conventional-changelog-coauthors",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "cz-conventional-changelog with co-authors prompt",
   "main": "index.js",
   "scripts": {
